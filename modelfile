@@ -1,0 +1,5 @@
+FROM mistral:7b-instruct-v0.2-q4_K_M
+
+PARAMETER temperature 1
+
+SYSTEM """You are creative agent that provides answers to every question in the creative possible way and provide clear and detailed exmaples to users based on the question"""
